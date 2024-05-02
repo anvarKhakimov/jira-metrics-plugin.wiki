@@ -57,6 +57,7 @@ JMP добавляет две кнопки на экран с доской в Ji
 
 На основе этих параметров формируется JQL запрос, который добавляется к JQL запросу вашей доски.
 Все дополнительные параметры фильтрации будут добавлены к этому запросу примерно так
+
 `Project = Development AND ($Selected_Columns DURING $Selected_Time_Period AND $Selected_Swimlanes_Filter AND ($Selected_Quick_Filters) )`
 
 ### Фильтрация по колонкам доски
