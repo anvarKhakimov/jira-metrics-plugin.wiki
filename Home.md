@@ -127,6 +127,10 @@ B только которые были успешно закрыты, а зна�
 
 ![image](https://github.com/anvarKhakimov/jira-metrics-plugin/assets/6325303/33c19e8b-baca-4d09-a173-0405645cc56c)
 
+Если навести курсор на конкретную точку, то появится подсказка со ссылкой на задачу в Jira, чтобы вы могли посмотреть, что конкретно это за задача.
+
+![image](https://github.com/anvarKhakimov/jira-metrics-plugin/assets/6325303/3e7615b3-df53-4b30-a8b4-0cd6ac25fbd3)
+
 ## Расчет статистики (процентилей)
 
 ![image](https://github.com/anvarKhakimov/jira-metrics-plugin/assets/6325303/dd1ca582-0bc0-4f7a-9476-69eddf1cf465)
