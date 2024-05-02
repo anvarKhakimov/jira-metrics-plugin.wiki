@@ -108,3 +108,11 @@ B только которые были успешно закрыты, а зна�
 Каждой частью итогового фильтра вы можете управлять через настройки доски.
 
 ![image](https://github.com/anvarKhakimov/jira-metrics-plugin/assets/6325303/2de19130-214f-4e50-8576-5b9bd2f1f865)
+
+# Полезные ссылки
+
+Ссылка на Chrome Store - https://chromewebstore.google.com/detail/jira-metrics-plugin/ehhncnkhbchjllmnbcfebjllhnkgnfpc
+
+Чат с поддержкой в Telegram - https://t.me/JiraMetrics
+
+GitHub репозиторий - https://github.com/anvarKhakimov/jira-metrics-plugin/
